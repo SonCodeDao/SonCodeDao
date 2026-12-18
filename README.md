@@ -52,7 +52,7 @@ A lightweight, open-source command-line tool for diagnosing common developer env
 
 ## Education & learning
 
-- Software Development — FPT Polytechnic, Vietnam.
+- Software Development — FPT University, Vietnam.
 - OpenAI Academy — Get Started with Codex (course and assessment completed; badge verification pending).
 
 ---
