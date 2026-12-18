@@ -4,21 +4,37 @@
 
 I'm a software development student at FPT Polytechnic, Vietnam. I enjoy turning everyday problems into practical software and exploring how AI can support the engineering process, from planning and implementation to testing and documentation.
 
-## Featured project
+## Featured projects
 
-### [MyHug Ascleon](https://github.com/SonCodeDao/devdoctor)
+### [MyHug Aionis](https://github.com/SonCodeDao/MyHug-Aionis)
+
+**Many minds. One memory.**
+
+An open-source, local-first memory and task continuity engine for AI coding agents.
+
+[![CI](https://github.com/SonCodeDao/MyHug-Aionis/actions/workflows/ci.yml/badge.svg)](https://github.com/SonCodeDao/MyHug-Aionis/actions/workflows/ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/SonCodeDao/MyHug-Aionis/blob/main/LICENSE)
+
+- Preserves project knowledge, decisions and checkpoints in local SQLite storage.
+- Provides scoped full-text retrieval and portable handoffs through CLI and MCP.
+- Verified live Codex model calls, Claude Code MCP connectivity and 18 automated tests across a cross-platform CI workflow.
+- Currently working toward fully authenticated cross-provider model continuity.
+
+[Explore MyHug Aionis →](https://github.com/SonCodeDao/MyHug-Aionis)
+
+### [MyHug Ascleon](https://github.com/SonCodeDao/MyHug-Ascleon)
 
 A lightweight, open-source command-line tool for diagnosing common developer environment issues before debugging an application.
 
-[![CI](https://github.com/SonCodeDao/devdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/SonCodeDao/devdoctor/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/SonCodeDao/devdoctor/blob/main/LICENSE)
+[![CI](https://github.com/SonCodeDao/MyHug-Ascleon/actions/workflows/ci.yml/badge.svg)](https://github.com/SonCodeDao/MyHug-Ascleon/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/SonCodeDao/MyHug-Ascleon/blob/main/LICENSE)
 
 - Checks Java, Maven, Node.js, npm, Git, environment variables and local TCP ports.
 - Runs locally with no third-party runtime dependencies.
 - Includes automated tests and a cross-platform CI workflow.
 - Developed with AI assistance; I guide the product requirements and test the software on Windows.
 
-[Explore the source code →](https://github.com/SonCodeDao/devdoctor)
+[Explore the source code →](https://github.com/SonCodeDao/MyHug-Ascleon)
 
 ## Technologies
 
