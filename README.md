@@ -6,21 +6,21 @@ I'm a software development student at FPT Polytechnic, Vietnam. I enjoy turning 
 
 ## Featured projects
 
-### [MyHug Aionis](https://github.com/SonCodeDao/MyHug-Aionis)
+### [MyHug Continuity](https://github.com/SonCodeDao/MyHug-Continuity)
 
 **Many minds. One memory.**
 
 An open-source, local-first memory and task continuity engine for AI coding agents.
 
-[![CI](https://github.com/SonCodeDao/MyHug-Aionis/actions/workflows/ci.yml/badge.svg)](https://github.com/SonCodeDao/MyHug-Aionis/actions/workflows/ci.yml)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/SonCodeDao/MyHug-Aionis/blob/main/LICENSE)
+[![CI](https://github.com/SonCodeDao/MyHug-Continuity/actions/workflows/ci.yml/badge.svg)](https://github.com/SonCodeDao/MyHug-Continuity/actions/workflows/ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://github.com/SonCodeDao/MyHug-Continuity/blob/main/LICENSE)
 
 - Preserves project knowledge, decisions and checkpoints in local SQLite storage.
 - Provides scoped full-text retrieval and portable handoffs through CLI and MCP.
 - Verified live Codex model calls, Claude Code MCP connectivity and 18 automated tests across a cross-platform CI workflow.
 - Currently working toward fully authenticated cross-provider model continuity.
 
-[Explore MyHug Aionis →](https://github.com/SonCodeDao/MyHug-Aionis)
+[Explore MyHug Continuity →](https://github.com/SonCodeDao/MyHug-Continuity)
 
 ### [MyHug Ascleon](https://github.com/SonCodeDao/MyHug-Ascleon)
 
