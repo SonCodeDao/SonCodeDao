@@ -6,7 +6,7 @@ I'm a software development student at FPT Polytechnic, Vietnam. I enjoy turning 
 
 ## Featured project
 
-### [DevDoctor](https://github.com/SonCodeDao/devdoctor)
+### [MyHug Ascleon](https://github.com/SonCodeDao/devdoctor)
 
 A lightweight, open-source command-line tool for diagnosing common developer environment issues before debugging an application.
 
